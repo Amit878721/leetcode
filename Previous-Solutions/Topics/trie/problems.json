@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "trie",
+    "name": "Trie",
+    "tagId": "27"
+  },
+  "updatedAt": "2026-12-06T21:21:43.353Z",
+  "problems": [
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "Previous-Solutions/0014-longest-common-prefix/",
+      "readmePath": "Previous-Solutions/0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0014-longest-common-prefix.cpp",
+          "path": "Previous-Solutions/0014-longest-common-prefix/0014-longest-common-prefix.cpp",
+          "sha": "5ced021079cd3860eab2b8f1351253f80a76a58d",
+          "lastSyncedAt": "2026-12-06T21:21:43.353Z"
+        }
+      ]
+    }
+  ]
+}
