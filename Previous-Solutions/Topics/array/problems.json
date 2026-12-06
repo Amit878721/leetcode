@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:24:13.200Z",
+  "updatedAt": "2026-12-06T21:24:43.570Z",
   "problems": [
     {
       "frontendId": "11",
@@ -604,6 +604,26 @@
           "path": "Previous-Solutions/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
           "sha": "1c84f4501b5ca8bab298ca9ec43a2ff714f895e0",
           "lastSyncedAt": "2026-12-06T21:17:35.860Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "Previous-Solutions/1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "Previous-Solutions/1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.cpp",
+          "path": "Previous-Solutions/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.cpp",
+          "sha": "932d52c1855241482b4adf757973d268033bcecf",
+          "lastSyncedAt": "2026-12-06T21:24:43.570Z"
         }
       ]
     },
