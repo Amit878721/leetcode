@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-06T21:15:09.281Z",
+  "problems": [
+    {
+      "frontendId": "1402",
+      "title": "Reducing Dishes",
+      "slug": "reducing-dishes",
+      "problemName": "1402-reducing-dishes",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reducing-dishes/",
+      "folderPath": "Previous-Solutions/1402-reducing-dishes/",
+      "readmePath": "Previous-Solutions/1402-reducing-dishes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1402-reducing-dishes.java",
+          "path": "Previous-Solutions/1402-reducing-dishes/1402-reducing-dishes.java",
+          "sha": "bae7aa449f12e89b893dcf42cabe3fe4c8a36c1b",
+          "lastSyncedAt": "2026-12-06T21:15:09.281Z"
+        }
+      ]
+    }
+  ]
+}
