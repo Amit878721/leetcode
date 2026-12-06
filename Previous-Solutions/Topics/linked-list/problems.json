@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "linked-list",
+    "name": "Linked List",
+    "tagId": "7"
+  },
+  "updatedAt": "2026-12-06T21:21:57.228Z",
+  "problems": [
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "Previous-Solutions/0206-reverse-linked-list/",
+      "readmePath": "Previous-Solutions/0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0206-reverse-linked-list.cpp",
+          "path": "Previous-Solutions/0206-reverse-linked-list/0206-reverse-linked-list.cpp",
+          "sha": "becc767833ada62f68e45bda7cf9c4aff2cfb81b",
+          "lastSyncedAt": "2026-12-06T21:21:57.228Z"
+        }
+      ]
+    }
+  ]
+}
