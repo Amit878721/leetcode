@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T21:22:54.226Z",
+  "updatedAt": "2026-12-06T21:24:33.045Z",
   "problems": [
     {
       "frontendId": "136",
@@ -124,6 +124,26 @@
           "path": "Previous-Solutions/0268-missing-number/0268-missing-number.java",
           "sha": "ad75c4d31563ee9ca75cf17e075f375c846e4b3c",
           "lastSyncedAt": "2026-12-06T21:20:37.177Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "401",
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "problemName": "0401-binary-watch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-watch/",
+      "folderPath": "Previous-Solutions/0401-binary-watch/",
+      "readmePath": "Previous-Solutions/0401-binary-watch/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0401-binary-watch.cpp",
+          "path": "Previous-Solutions/0401-binary-watch/0401-binary-watch.cpp",
+          "sha": "d7a6e1a3c7c95be128bf81664297dd00008a0d46",
+          "lastSyncedAt": "2026-12-06T21:24:33.045Z"
         }
       ]
     },
