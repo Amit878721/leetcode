@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T21:20:20.369Z",
+  "updatedAt": "2026-12-06T21:20:29.645Z",
   "problems": [
     {
       "frontendId": "136",
@@ -144,6 +144,26 @@
           "path": "Previous-Solutions/0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "833fc72c0a6c116d7d25f00620b8bb1b36baf4a0",
           "lastSyncedAt": "2026-12-06T21:16:09.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1018",
+      "title": "Binary Prefix Divisible By 5",
+      "slug": "binary-prefix-divisible-by-5",
+      "problemName": "1018-binary-prefix-divisible-by-5",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-prefix-divisible-by-5/",
+      "folderPath": "Previous-Solutions/1018-binary-prefix-divisible-by-5/",
+      "readmePath": "Previous-Solutions/1018-binary-prefix-divisible-by-5/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1018-binary-prefix-divisible-by-5.java",
+          "path": "Previous-Solutions/1018-binary-prefix-divisible-by-5/1018-binary-prefix-divisible-by-5.java",
+          "sha": "af572715232fd61d1b871fc6539a5e6e76ce9179",
+          "lastSyncedAt": "2026-12-06T21:20:29.645Z"
         }
       ]
     }
