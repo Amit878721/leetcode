@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:16:23.482Z",
+  "updatedAt": "2026-12-06T21:16:55.519Z",
   "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "Previous-Solutions/0050-powx-n/",
+      "readmePath": "Previous-Solutions/0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "Previous-Solutions/0050-powx-n/0050-powx-n.java",
+          "sha": "bb29c71ef4b0315f33b7519cf5f6b0fb9e210026",
+          "lastSyncedAt": "2026-12-06T21:16:55.519Z"
+        }
+      ]
+    },
     {
       "frontendId": "367",
       "title": "Valid Perfect Square",
