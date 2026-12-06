@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-06T21:14:37.712Z",
+  "updatedAt": "2026-12-06T21:15:00.717Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "Previous-Solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "751791be96de7ba7905d3ded646a695a85206fd5",
           "lastSyncedAt": "2026-12-06T21:14:37.712Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "Previous-Solutions/0643-maximum-average-subarray-i/",
+      "readmePath": "Previous-Solutions/0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0643-maximum-average-subarray-i.java",
+          "path": "Previous-Solutions/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+          "sha": "b145913b8c0ceb51d52a49ab2aa942eff985715d",
+          "lastSyncedAt": "2026-12-06T21:15:00.717Z"
         }
       ]
     },
