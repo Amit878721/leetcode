@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:17:03.135Z",
+  "updatedAt": "2026-12-06T21:17:16.130Z",
   "problems": [
     {
       "frontendId": "50",
@@ -64,6 +64,26 @@
           "path": "Previous-Solutions/0367-valid-perfect-square/0367-valid-perfect-square.java",
           "sha": "e00fb9afca95df70df1fa95e0ead2bac9b8c940f",
           "lastSyncedAt": "2026-12-06T21:13:42.020Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "Previous-Solutions/0509-fibonacci-number/",
+      "readmePath": "Previous-Solutions/0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0509-fibonacci-number.java",
+          "path": "Previous-Solutions/0509-fibonacci-number/0509-fibonacci-number.java",
+          "sha": "849033bf1ed41431d6a9f17583920ef80b6e323a",
+          "lastSyncedAt": "2026-12-06T21:17:16.130Z"
         }
       ]
     },
