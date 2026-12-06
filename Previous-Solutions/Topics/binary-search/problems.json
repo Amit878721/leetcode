@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T21:14:05.225Z",
+  "updatedAt": "2026-12-06T21:14:37.712Z",
   "problems": [
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "Previous-Solutions/0209-minimum-size-subarray-sum/",
+      "readmePath": "Previous-Solutions/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0209-minimum-size-subarray-sum.java",
+          "path": "Previous-Solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
+          "sha": "751791be96de7ba7905d3ded646a695a85206fd5",
+          "lastSyncedAt": "2026-12-06T21:14:37.712Z"
+        }
+      ]
+    },
     {
       "frontendId": "367",
       "title": "Valid Perfect Square",
