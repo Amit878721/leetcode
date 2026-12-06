@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:20:20.369Z",
+  "updatedAt": "2026-12-06T21:20:29.645Z",
   "problems": [
     {
       "frontendId": "11",
@@ -324,6 +324,26 @@
           "path": "Previous-Solutions/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
           "sha": "9162d6bd15c41f50441c8e5ddabbee6ff3162bb0",
           "lastSyncedAt": "2026-12-06T21:14:05.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1018",
+      "title": "Binary Prefix Divisible By 5",
+      "slug": "binary-prefix-divisible-by-5",
+      "problemName": "1018-binary-prefix-divisible-by-5",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-prefix-divisible-by-5/",
+      "folderPath": "Previous-Solutions/1018-binary-prefix-divisible-by-5/",
+      "readmePath": "Previous-Solutions/1018-binary-prefix-divisible-by-5/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1018-binary-prefix-divisible-by-5.java",
+          "path": "Previous-Solutions/1018-binary-prefix-divisible-by-5/1018-binary-prefix-divisible-by-5.java",
+          "sha": "af572715232fd61d1b871fc6539a5e6e76ce9179",
+          "lastSyncedAt": "2026-12-06T21:20:29.645Z"
         }
       ]
     },
