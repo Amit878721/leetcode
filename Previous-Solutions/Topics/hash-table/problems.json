@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T21:21:11.958Z",
+  "updatedAt": "2026-12-06T21:24:04.815Z",
   "problems": [
     {
       "frontendId": "3",
@@ -124,6 +124,26 @@
           "path": "Previous-Solutions/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "63148f846656099b6da52f5493268559ee803e55",
           "lastSyncedAt": "2026-12-06T21:18:52.754Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3678",
+      "title": "Smallest Absent Positive Greater Than Average",
+      "slug": "smallest-absent-positive-greater-than-average",
+      "problemName": "3678-smallest-absent-positive-greater-than-average",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-absent-positive-greater-than-average/",
+      "folderPath": "Previous-Solutions/3678-smallest-absent-positive-greater-than-average/",
+      "readmePath": "Previous-Solutions/3678-smallest-absent-positive-greater-than-average/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3678-smallest-absent-positive-greater-than-average.cpp",
+          "path": "Previous-Solutions/3678-smallest-absent-positive-greater-than-average/3678-smallest-absent-positive-greater-than-average.cpp",
+          "sha": "a78e21dbbf3ffb7371e5c7be684cd63454692c91",
+          "lastSyncedAt": "2026-12-06T21:24:04.815Z"
         }
       ]
     },
