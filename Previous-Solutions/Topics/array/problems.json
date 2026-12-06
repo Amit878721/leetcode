@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:23:54.886Z",
+  "updatedAt": "2026-12-06T21:24:04.815Z",
   "problems": [
     {
       "frontendId": "11",
@@ -604,6 +604,26 @@
           "path": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.java",
           "sha": "4ffb0bdabf81373992e8c3ceee80039bd52c0eed",
           "lastSyncedAt": "2026-12-06T21:15:47.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3678",
+      "title": "Smallest Absent Positive Greater Than Average",
+      "slug": "smallest-absent-positive-greater-than-average",
+      "problemName": "3678-smallest-absent-positive-greater-than-average",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-absent-positive-greater-than-average/",
+      "folderPath": "Previous-Solutions/3678-smallest-absent-positive-greater-than-average/",
+      "readmePath": "Previous-Solutions/3678-smallest-absent-positive-greater-than-average/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3678-smallest-absent-positive-greater-than-average.cpp",
+          "path": "Previous-Solutions/3678-smallest-absent-positive-greater-than-average/3678-smallest-absent-positive-greater-than-average.cpp",
+          "sha": "a78e21dbbf3ffb7371e5c7be684cd63454692c91",
+          "lastSyncedAt": "2026-12-06T21:24:04.815Z"
         }
       ]
     },
