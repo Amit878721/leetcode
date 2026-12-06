@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:21:21.718Z",
+  "updatedAt": "2026-12-06T21:22:42.891Z",
   "problems": [
     {
       "frontendId": "50",
@@ -104,6 +104,26 @@
           "path": "Previous-Solutions/0268-missing-number/0268-missing-number.java",
           "sha": "ad75c4d31563ee9ca75cf17e075f375c846e4b3c",
           "lastSyncedAt": "2026-12-06T21:20:37.177Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "357",
+      "title": "Count Numbers with Unique Digits",
+      "slug": "count-numbers-with-unique-digits",
+      "problemName": "0357-count-numbers-with-unique-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-numbers-with-unique-digits/",
+      "folderPath": "Previous-Solutions/0357-count-numbers-with-unique-digits/",
+      "readmePath": "Previous-Solutions/0357-count-numbers-with-unique-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0357-count-numbers-with-unique-digits.cpp",
+          "path": "Previous-Solutions/0357-count-numbers-with-unique-digits/0357-count-numbers-with-unique-digits.cpp",
+          "sha": "19d88ca06cbf2c5c8c7d635e15ed860b63c004d2",
+          "lastSyncedAt": "2026-12-06T21:22:42.891Z"
         }
       ]
     },
