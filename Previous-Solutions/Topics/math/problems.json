@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:23:14.114Z",
+  "updatedAt": "2026-12-06T21:23:32.685Z",
   "problems": [
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "Previous-Solutions/0009-palindrome-number/",
+      "readmePath": "Previous-Solutions/0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0009-palindrome-number.cpp",
+          "path": "Previous-Solutions/0009-palindrome-number/0009-palindrome-number.cpp",
+          "sha": "f9ca3e066c8e17eab2da4ca9786a6d329ab9d6d7",
+          "lastSyncedAt": "2026-12-06T21:23:32.685Z"
+        }
+      ]
+    },
     {
       "frontendId": "43",
       "title": "Multiply Strings",
