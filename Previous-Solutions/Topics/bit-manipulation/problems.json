@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T21:20:37.177Z",
+  "updatedAt": "2026-12-06T21:22:54.226Z",
   "problems": [
     {
       "frontendId": "136",
@@ -64,6 +64,26 @@
           "path": "Previous-Solutions/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.cpp",
           "sha": "0e71b247a3db694506e8c8afb04f0fda25d0c15e",
           "lastSyncedAt": "2026-12-06T21:13:51.078Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "Previous-Solutions/0231-power-of-two/",
+      "readmePath": "Previous-Solutions/0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0231-power-of-two.cpp",
+          "path": "Previous-Solutions/0231-power-of-two/0231-power-of-two.cpp",
+          "sha": "bcdd7cb45ff180a515f6efe35c04bacc483b8603",
+          "lastSyncedAt": "2026-12-06T21:22:54.226Z"
         }
       ]
     },
