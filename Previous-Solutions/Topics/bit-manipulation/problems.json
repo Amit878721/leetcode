@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T21:13:46.453Z",
+  "updatedAt": "2026-12-06T21:13:51.078Z",
   "problems": [
     {
       "frontendId": "191",
@@ -43,7 +43,7 @@
           "filename": "0201-bitwise-and-of-numbers-range.cpp",
           "path": "Previous-Solutions/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.cpp",
           "sha": "0e71b247a3db694506e8c8afb04f0fda25d0c15e",
-          "lastSyncedAt": "2026-12-06T21:10:21.752Z"
+          "lastSyncedAt": "2026-12-06T21:13:51.078Z"
         }
       ]
     },
