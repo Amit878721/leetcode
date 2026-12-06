@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-06T21:13:59.272Z",
+  "updatedAt": "2026-12-06T21:18:05.390Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Previous-Solutions/0169-majority-element/",
+      "readmePath": "Previous-Solutions/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "Previous-Solutions/0169-majority-element/0169-majority-element.java",
+          "sha": "dc1f0c17ec0ea4ef68319855919e5385697df852",
+          "lastSyncedAt": "2026-12-06T21:18:05.390Z"
+        }
+      ]
+    },
     {
       "frontendId": "191",
       "title": "Number of 1 Bits",
