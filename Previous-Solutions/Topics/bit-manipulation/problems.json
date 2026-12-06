@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T21:10:27.340Z",
+  "updatedAt": "2026-12-06T21:10:32.427Z",
   "problems": [
     {
       "frontendId": "201",
@@ -64,6 +64,26 @@
           "path": "Previous-Solutions/0461-hamming-distance/0461-hamming-distance.java",
           "sha": "c7977763795fd2faf73d3d0280ba8a6beb0f006f",
           "lastSyncedAt": "2026-12-06T21:10:27.340Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "476",
+      "title": "Number Complement",
+      "slug": "number-complement",
+      "problemName": "0476-number-complement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-complement/",
+      "folderPath": "Previous-Solutions/0476-number-complement/",
+      "readmePath": "Previous-Solutions/0476-number-complement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0476-number-complement.java",
+          "path": "Previous-Solutions/0476-number-complement/0476-number-complement.java",
+          "sha": "9c5589bc0328f32f75a808359c0129e0f48deff9",
+          "lastSyncedAt": "2026-12-06T21:10:32.427Z"
         }
       ]
     }
