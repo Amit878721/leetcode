@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T21:13:42.020Z",
+  "updatedAt": "2026-12-06T21:14:05.225Z",
   "problems": [
     {
       "frontendId": "367",
@@ -24,6 +24,26 @@
           "path": "Previous-Solutions/0367-valid-perfect-square/0367-valid-perfect-square.java",
           "sha": "e00fb9afca95df70df1fa95e0ead2bac9b8c940f",
           "lastSyncedAt": "2026-12-06T21:13:42.020Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "Previous-Solutions/1004-max-consecutive-ones-iii/",
+      "readmePath": "Previous-Solutions/1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1004-max-consecutive-ones-iii.java",
+          "path": "Previous-Solutions/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
+          "sha": "9162d6bd15c41f50441c8e5ddabbee6ff3162bb0",
+          "lastSyncedAt": "2026-12-06T21:14:05.225Z"
         }
       ]
     }
