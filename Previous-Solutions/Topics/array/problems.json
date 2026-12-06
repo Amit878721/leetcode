@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:24:04.815Z",
+  "updatedAt": "2026-12-06T21:24:13.200Z",
   "problems": [
     {
       "frontendId": "11",
@@ -204,6 +204,26 @@
           "path": "Previous-Solutions/0066-plus-one/0066-plus-one.cpp",
           "sha": "02df2b327b964021a0af07d497c417891a97e15b",
           "lastSyncedAt": "2026-12-06T21:21:21.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "Previous-Solutions/0075-sort-colors/",
+      "readmePath": "Previous-Solutions/0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0075-sort-colors.cpp",
+          "path": "Previous-Solutions/0075-sort-colors/0075-sort-colors.cpp",
+          "sha": "d584a1dfdac7990d108eb8fa4478ac2acfcecc8b",
+          "lastSyncedAt": "2026-12-06T21:24:13.200Z"
         }
       ]
     },
