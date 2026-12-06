@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-06T21:15:09.281Z",
+  "updatedAt": "2026-12-06T21:15:47.175Z",
   "problems": [
     {
       "frontendId": "1402",
@@ -24,6 +24,26 @@
           "path": "Previous-Solutions/1402-reducing-dishes/1402-reducing-dishes.java",
           "sha": "bae7aa449f12e89b893dcf42cabe3fe4c8a36c1b",
           "lastSyncedAt": "2026-12-06T21:15:09.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2389",
+      "title": "Longest Subsequence With Limited Sum",
+      "slug": "longest-subsequence-with-limited-sum",
+      "problemName": "2389-longest-subsequence-with-limited-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/",
+      "folderPath": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/",
+      "readmePath": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2389-longest-subsequence-with-limited-sum.java",
+          "path": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.java",
+          "sha": "4ffb0bdabf81373992e8c3ceee80039bd52c0eed",
+          "lastSyncedAt": "2026-12-06T21:15:47.175Z"
         }
       ]
     }
