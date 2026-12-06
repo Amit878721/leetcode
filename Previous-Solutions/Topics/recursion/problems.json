@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-06T21:16:09.744Z",
+  "problems": [
+    {
+      "frontendId": "779",
+      "title": "K-th Symbol in Grammar",
+      "slug": "k-th-symbol-in-grammar",
+      "problemName": "0779-k-th-symbol-in-grammar",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-th-symbol-in-grammar/",
+      "folderPath": "Previous-Solutions/0779-k-th-symbol-in-grammar/",
+      "readmePath": "Previous-Solutions/0779-k-th-symbol-in-grammar/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0779-k-th-symbol-in-grammar.java",
+          "path": "Previous-Solutions/0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
+          "sha": "833fc72c0a6c116d7d25f00620b8bb1b36baf4a0",
+          "lastSyncedAt": "2026-12-06T21:16:09.744Z"
+        }
+      ]
+    }
+  ]
+}
