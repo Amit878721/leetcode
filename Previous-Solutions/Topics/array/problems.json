@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:15:47.175Z",
+  "updatedAt": "2026-12-06T21:16:01.734Z",
   "problems": [
     {
       "frontendId": "209",
@@ -124,6 +124,26 @@
           "path": "Previous-Solutions/1402-reducing-dishes/1402-reducing-dishes.java",
           "sha": "bae7aa449f12e89b893dcf42cabe3fe4c8a36c1b",
           "lastSyncedAt": "2026-12-06T21:15:09.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "Previous-Solutions/1480-running-sum-of-1d-array/",
+      "readmePath": "Previous-Solutions/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "Previous-Solutions/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "78cbdf09cb4ccd7c5fdb316e66dcd2a097891199",
+          "lastSyncedAt": "2026-12-06T21:16:01.734Z"
         }
       ]
     },
