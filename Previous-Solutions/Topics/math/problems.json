@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:16:09.744Z",
+  "updatedAt": "2026-12-06T21:16:23.482Z",
   "problems": [
     {
       "frontendId": "367",
@@ -44,6 +44,26 @@
           "path": "Previous-Solutions/0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "833fc72c0a6c116d7d25f00620b8bb1b36baf4a0",
           "lastSyncedAt": "2026-12-06T21:16:09.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "slug": "gcd-of-odd-and-even-sums",
+      "problemName": "3658-gcd-of-odd-and-even-sums",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/gcd-of-odd-and-even-sums/",
+      "folderPath": "Previous-Solutions/3658-gcd-of-odd-and-even-sums/",
+      "readmePath": "Previous-Solutions/3658-gcd-of-odd-and-even-sums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3658-gcd-of-odd-and-even-sums.java",
+          "path": "Previous-Solutions/3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
+          "sha": "cbfb7f45b99be697e2487e88d7bf888b23076943",
+          "lastSyncedAt": "2026-12-06T21:16:23.482Z"
         }
       ]
     }
