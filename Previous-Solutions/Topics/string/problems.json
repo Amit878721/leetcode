@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T21:23:26.119Z",
+  "updatedAt": "2026-12-06T21:25:32.242Z",
   "problems": [
     {
       "frontendId": "3",
@@ -224,6 +224,26 @@
           "path": "Previous-Solutions/1513-number-of-substrings-with-only-1s/1513-number-of-substrings-with-only-1s.java",
           "sha": "f0c58913e2c9c8f277350eb2b2cb7b961683dce2",
           "lastSyncedAt": "2026-12-06T21:21:02.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "Previous-Solutions/1768-merge-strings-alternately/",
+      "readmePath": "Previous-Solutions/1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1768-merge-strings-alternately.cpp",
+          "path": "Previous-Solutions/1768-merge-strings-alternately/1768-merge-strings-alternately.cpp",
+          "sha": "dde002aa5f59351f13d4f2ae52dd7eb296049a83",
+          "lastSyncedAt": "2026-12-06T21:25:32.242Z"
         }
       ]
     },
