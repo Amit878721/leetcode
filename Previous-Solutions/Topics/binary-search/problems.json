@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-12-06T21:09:57.798Z",
+  "problems": [
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "Previous-Solutions/0367-valid-perfect-square/",
+      "readmePath": "Previous-Solutions/0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0367-valid-perfect-square.java",
+          "path": "Previous-Solutions/0367-valid-perfect-square/0367-valid-perfect-square.java",
+          "sha": "e00fb9afca95df70df1fa95e0ead2bac9b8c940f",
+          "lastSyncedAt": "2026-12-06T21:09:57.798Z"
+        }
+      ]
+    }
+  ]
+}
