@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T21:10:32.427Z",
+  "updatedAt": "2026-12-06T21:10:38.217Z",
   "problems": [
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "Previous-Solutions/0191-number-of-1-bits/",
+      "readmePath": "Previous-Solutions/0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0191-number-of-1-bits.java",
+          "path": "Previous-Solutions/0191-number-of-1-bits/0191-number-of-1-bits.java",
+          "sha": "0fbba25110d8f05a48d30949960f0b325135b9a7",
+          "lastSyncedAt": "2026-12-06T21:10:38.217Z"
+        }
+      ]
+    },
     {
       "frontendId": "201",
       "title": "Bitwise AND of Numbers Range",
