@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T21:17:27.759Z",
+  "updatedAt": "2026-12-06T21:17:44.822Z",
   "problems": [
     {
       "frontendId": "3",
@@ -84,6 +84,26 @@
           "path": "Previous-Solutions/2483-minimum-penalty-for-a-shop/2483-minimum-penalty-for-a-shop.java",
           "sha": "b2b4995c3919aa9b0d8c56f998ab4fc159fad865",
           "lastSyncedAt": "2026-12-06T21:15:28.775Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3838",
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "problemName": "3838-weighted-word-mapping",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/weighted-word-mapping/",
+      "folderPath": "Previous-Solutions/3838-weighted-word-mapping/",
+      "readmePath": "Previous-Solutions/3838-weighted-word-mapping/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3838-weighted-word-mapping.java",
+          "path": "Previous-Solutions/3838-weighted-word-mapping/3838-weighted-word-mapping.java",
+          "sha": "32211962a3f91e2a0270cfbf5515de6b54fb8df5",
+          "lastSyncedAt": "2026-12-06T21:17:44.822Z"
         }
       ]
     }
