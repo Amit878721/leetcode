@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-06T21:20:11.370Z",
+  "updatedAt": "2026-12-06T21:22:42.891Z",
   "problems": [
     {
       "frontendId": "53",
@@ -64,6 +64,26 @@
           "path": "Previous-Solutions/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "63268c83e9f9dd1ac319c7b353968be03ab3fb0a",
           "lastSyncedAt": "2026-12-06T21:20:11.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "357",
+      "title": "Count Numbers with Unique Digits",
+      "slug": "count-numbers-with-unique-digits",
+      "problemName": "0357-count-numbers-with-unique-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-numbers-with-unique-digits/",
+      "folderPath": "Previous-Solutions/0357-count-numbers-with-unique-digits/",
+      "readmePath": "Previous-Solutions/0357-count-numbers-with-unique-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0357-count-numbers-with-unique-digits.cpp",
+          "path": "Previous-Solutions/0357-count-numbers-with-unique-digits/0357-count-numbers-with-unique-digits.cpp",
+          "sha": "19d88ca06cbf2c5c8c7d635e15ed860b63c004d2",
+          "lastSyncedAt": "2026-12-06T21:22:42.891Z"
         }
       ]
     },
