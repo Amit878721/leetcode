@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-06T21:14:37.712Z",
+  "updatedAt": "2026-12-06T21:15:28.775Z",
   "problems": [
     {
       "frontendId": "209",
@@ -44,6 +44,26 @@
           "path": "Previous-Solutions/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
           "sha": "9162d6bd15c41f50441c8e5ddabbee6ff3162bb0",
           "lastSyncedAt": "2026-12-06T21:14:05.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2483",
+      "title": "Minimum Penalty for a Shop",
+      "slug": "minimum-penalty-for-a-shop",
+      "problemName": "2483-minimum-penalty-for-a-shop",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-penalty-for-a-shop/",
+      "folderPath": "Previous-Solutions/2483-minimum-penalty-for-a-shop/",
+      "readmePath": "Previous-Solutions/2483-minimum-penalty-for-a-shop/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2483-minimum-penalty-for-a-shop.java",
+          "path": "Previous-Solutions/2483-minimum-penalty-for-a-shop/2483-minimum-penalty-for-a-shop.java",
+          "sha": "b2b4995c3919aa9b0d8c56f998ab4fc159fad865",
+          "lastSyncedAt": "2026-12-06T21:15:28.775Z"
         }
       ]
     }
