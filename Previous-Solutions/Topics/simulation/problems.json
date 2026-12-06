@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-06T21:19:13.835Z",
+  "updatedAt": "2026-12-06T21:23:03.883Z",
   "problems": [
+    {
+      "frontendId": "43",
+      "title": "Multiply Strings",
+      "slug": "multiply-strings",
+      "problemName": "0043-multiply-strings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/multiply-strings/",
+      "folderPath": "Previous-Solutions/0043-multiply-strings/",
+      "readmePath": "Previous-Solutions/0043-multiply-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0043-multiply-strings.cpp",
+          "path": "Previous-Solutions/0043-multiply-strings/0043-multiply-strings.cpp",
+          "sha": "602f906e02a36b421eca09dd5318717d7f278a30",
+          "lastSyncedAt": "2026-12-06T21:23:03.883Z"
+        }
+      ]
+    },
     {
       "frontendId": "3775",
       "title": "Reverse Words With Same Vowel Count",
