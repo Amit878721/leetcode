@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:23:47.069Z",
+  "updatedAt": "2026-12-06T21:23:54.886Z",
   "problems": [
     {
       "frontendId": "11",
@@ -204,6 +204,26 @@
           "path": "Previous-Solutions/0066-plus-one/0066-plus-one.cpp",
           "sha": "02df2b327b964021a0af07d497c417891a97e15b",
           "lastSyncedAt": "2026-12-06T21:21:21.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "Previous-Solutions/0088-merge-sorted-array/",
+      "readmePath": "Previous-Solutions/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0088-merge-sorted-array.cpp",
+          "path": "Previous-Solutions/0088-merge-sorted-array/0088-merge-sorted-array.cpp",
+          "sha": "91f6638d87e58405ff0261db3430886cb1be3f54",
+          "lastSyncedAt": "2026-12-06T21:23:54.886Z"
         }
       ]
     },
