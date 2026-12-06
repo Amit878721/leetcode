@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T21:22:08.409Z",
+  "updatedAt": "2026-12-06T21:23:47.069Z",
   "problems": [
     {
       "frontendId": "11",
@@ -84,6 +84,26 @@
           "path": "Previous-Solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "sha": "96d8bfe0d003ef39a7db81474ae4819001e8ba6f",
           "lastSyncedAt": "2026-12-06T21:22:08.409Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "31",
+      "title": "Next Permutation",
+      "slug": "next-permutation",
+      "problemName": "0031-next-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
+      "folderPath": "Previous-Solutions/0031-next-permutation/",
+      "readmePath": "Previous-Solutions/0031-next-permutation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0031-next-permutation.cpp",
+          "path": "Previous-Solutions/0031-next-permutation/0031-next-permutation.cpp",
+          "sha": "7e28833612c9fbf3b47cd6f4d5d5407b357b519a",
+          "lastSyncedAt": "2026-12-06T21:23:47.069Z"
         }
       ]
     },
