@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:20:37.177Z",
+  "updatedAt": "2026-12-06T21:21:02.953Z",
   "problems": [
     {
       "frontendId": "50",
@@ -144,6 +144,26 @@
           "path": "Previous-Solutions/0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "833fc72c0a6c116d7d25f00620b8bb1b36baf4a0",
           "lastSyncedAt": "2026-12-06T21:16:09.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1513",
+      "title": "Number of Substrings With Only 1s",
+      "slug": "number-of-substrings-with-only-1s",
+      "problemName": "1513-number-of-substrings-with-only-1s",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-with-only-1s/",
+      "folderPath": "Previous-Solutions/1513-number-of-substrings-with-only-1s/",
+      "readmePath": "Previous-Solutions/1513-number-of-substrings-with-only-1s/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1513-number-of-substrings-with-only-1s.java",
+          "path": "Previous-Solutions/1513-number-of-substrings-with-only-1s/1513-number-of-substrings-with-only-1s.java",
+          "sha": "f0c58913e2c9c8f277350eb2b2cb7b961683dce2",
+          "lastSyncedAt": "2026-12-06T21:21:02.953Z"
         }
       ]
     },
