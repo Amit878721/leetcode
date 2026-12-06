@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T21:21:02.953Z",
+  "updatedAt": "2026-12-06T21:21:21.718Z",
   "problems": [
     {
       "frontendId": "50",
@@ -24,6 +24,26 @@
           "path": "Previous-Solutions/0050-powx-n/0050-powx-n.java",
           "sha": "bb29c71ef4b0315f33b7519cf5f6b0fb9e210026",
           "lastSyncedAt": "2026-12-06T21:16:55.519Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "Previous-Solutions/0066-plus-one/",
+      "readmePath": "Previous-Solutions/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0066-plus-one.cpp",
+          "path": "Previous-Solutions/0066-plus-one/0066-plus-one.cpp",
+          "sha": "02df2b327b964021a0af07d497c417891a97e15b",
+          "lastSyncedAt": "2026-12-06T21:21:21.718Z"
         }
       ]
     },
