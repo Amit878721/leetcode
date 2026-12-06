@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T21:19:13.835Z",
+  "updatedAt": "2026-12-06T21:21:02.953Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "Previous-Solutions/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "e938a9c2700a5063a38f293062cdd314d3c3afd1",
           "lastSyncedAt": "2026-12-06T21:18:45.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1513",
+      "title": "Number of Substrings With Only 1s",
+      "slug": "number-of-substrings-with-only-1s",
+      "problemName": "1513-number-of-substrings-with-only-1s",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-with-only-1s/",
+      "folderPath": "Previous-Solutions/1513-number-of-substrings-with-only-1s/",
+      "readmePath": "Previous-Solutions/1513-number-of-substrings-with-only-1s/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1513-number-of-substrings-with-only-1s.java",
+          "path": "Previous-Solutions/1513-number-of-substrings-with-only-1s/1513-number-of-substrings-with-only-1s.java",
+          "sha": "f0c58913e2c9c8f277350eb2b2cb7b961683dce2",
+          "lastSyncedAt": "2026-12-06T21:21:02.953Z"
         }
       ]
     },
