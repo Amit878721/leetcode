@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:19:31.398Z",
+  "updatedAt": "2026-12-06T21:19:41.206Z",
   "problems": [
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "Previous-Solutions/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "Previous-Solutions/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0026-remove-duplicates-from-sorted-array.java",
+          "path": "Previous-Solutions/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+          "sha": "aad75e084255e264bf094fa0e4a6f4892cc792b8",
+          "lastSyncedAt": "2026-12-06T21:19:41.206Z"
+        }
+      ]
+    },
     {
       "frontendId": "27",
       "title": "Remove Element",
