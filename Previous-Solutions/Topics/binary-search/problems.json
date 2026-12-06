@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T21:24:51.274Z",
+  "updatedAt": "2026-12-06T21:25:05.847Z",
   "problems": [
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "Previous-Solutions/0033-search-in-rotated-sorted-array/",
+      "readmePath": "Previous-Solutions/0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0033-search-in-rotated-sorted-array.cpp",
+          "path": "Previous-Solutions/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp",
+          "sha": "e2b27226916b8b439aae48e048da42addf7988ec",
+          "lastSyncedAt": "2026-12-06T21:25:05.847Z"
+        }
+      ]
+    },
     {
       "frontendId": "34",
       "title": "Find First and Last Position of Element in Sorted Array",
