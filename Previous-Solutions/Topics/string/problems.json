@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T21:21:02.953Z",
+  "updatedAt": "2026-12-06T21:21:29.077Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "Previous-Solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
           "sha": "ac02cac59303563525be0cc6719b13292a9c4945",
           "lastSyncedAt": "2026-12-06T21:14:21.882Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "Previous-Solutions/0020-valid-parentheses/",
+      "readmePath": "Previous-Solutions/0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0020-valid-parentheses.cpp",
+          "path": "Previous-Solutions/0020-valid-parentheses/0020-valid-parentheses.cpp",
+          "sha": "cdd7e4aba64c9f987b3c1c511531085803d5ff68",
+          "lastSyncedAt": "2026-12-06T21:21:29.077Z"
         }
       ]
     },
