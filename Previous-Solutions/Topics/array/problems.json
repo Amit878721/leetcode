@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:17:35.860Z",
+  "updatedAt": "2026-12-06T21:17:44.822Z",
   "problems": [
     {
       "frontendId": "209",
@@ -184,6 +184,26 @@
           "path": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.java",
           "sha": "4ffb0bdabf81373992e8c3ceee80039bd52c0eed",
           "lastSyncedAt": "2026-12-06T21:15:47.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3838",
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "problemName": "3838-weighted-word-mapping",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/weighted-word-mapping/",
+      "folderPath": "Previous-Solutions/3838-weighted-word-mapping/",
+      "readmePath": "Previous-Solutions/3838-weighted-word-mapping/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3838-weighted-word-mapping.java",
+          "path": "Previous-Solutions/3838-weighted-word-mapping/3838-weighted-word-mapping.java",
+          "sha": "32211962a3f91e2a0270cfbf5515de6b54fb8df5",
+          "lastSyncedAt": "2026-12-06T21:17:44.822Z"
         }
       ]
     },
