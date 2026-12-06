@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "enumeration",
+    "name": "Enumeration",
+    "tagId": "61066"
+  },
+  "updatedAt": "2026-12-06T21:16:44.481Z",
+  "problems": [
+    {
+      "frontendId": "3880",
+      "title": "Minimum Absolute Difference Between Two Values",
+      "slug": "minimum-absolute-difference-between-two-values",
+      "problemName": "3880-minimum-absolute-difference-between-two-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference-between-two-values/",
+      "folderPath": "Previous-Solutions/3880-minimum-absolute-difference-between-two-values/",
+      "readmePath": "Previous-Solutions/3880-minimum-absolute-difference-between-two-values/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3880-minimum-absolute-difference-between-two-values.java",
+          "path": "Previous-Solutions/3880-minimum-absolute-difference-between-two-values/3880-minimum-absolute-difference-between-two-values.java",
+          "sha": "21c062d2a2fb275d94c7129a1325c161f2d2f8f1",
+          "lastSyncedAt": "2026-12-06T21:16:44.481Z"
+        }
+      ]
+    }
+  ]
+}
