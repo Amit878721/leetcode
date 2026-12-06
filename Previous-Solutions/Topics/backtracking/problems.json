@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-06T21:22:42.891Z",
+  "updatedAt": "2026-12-06T21:24:33.045Z",
   "problems": [
     {
       "frontendId": "39",
@@ -44,6 +44,26 @@
           "path": "Previous-Solutions/0357-count-numbers-with-unique-digits/0357-count-numbers-with-unique-digits.cpp",
           "sha": "19d88ca06cbf2c5c8c7d635e15ed860b63c004d2",
           "lastSyncedAt": "2026-12-06T21:22:42.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "401",
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "problemName": "0401-binary-watch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-watch/",
+      "folderPath": "Previous-Solutions/0401-binary-watch/",
+      "readmePath": "Previous-Solutions/0401-binary-watch/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0401-binary-watch.cpp",
+          "path": "Previous-Solutions/0401-binary-watch/0401-binary-watch.cpp",
+          "sha": "d7a6e1a3c7c95be128bf81664297dd00008a0d46",
+          "lastSyncedAt": "2026-12-06T21:24:33.045Z"
         }
       ]
     }
