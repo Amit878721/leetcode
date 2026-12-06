@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "ternary-search",
+    "name": "Ternary Search",
+    "tagId": "79567"
+  },
+  "updatedAt": "2026-12-06T21:24:51.274Z",
+  "problems": [
+    {
+      "frontendId": "852",
+      "title": "Peak Index in a Mountain Array",
+      "slug": "peak-index-in-a-mountain-array",
+      "problemName": "0852-peak-index-in-a-mountain-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+      "folderPath": "Previous-Solutions/0852-peak-index-in-a-mountain-array/",
+      "readmePath": "Previous-Solutions/0852-peak-index-in-a-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0852-peak-index-in-a-mountain-array.cpp",
+          "path": "Previous-Solutions/0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp",
+          "sha": "d913bfe8659ff5906f4bd203789fadbb0d0ce8fa",
+          "lastSyncedAt": "2026-12-06T21:24:51.274Z"
+        }
+      ]
+    }
+  ]
+}
