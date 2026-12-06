@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:16:01.734Z",
+  "updatedAt": "2026-12-06T21:16:44.481Z",
   "problems": [
     {
       "frontendId": "209",
@@ -164,6 +164,26 @@
           "path": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.java",
           "sha": "4ffb0bdabf81373992e8c3ceee80039bd52c0eed",
           "lastSyncedAt": "2026-12-06T21:15:47.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3880",
+      "title": "Minimum Absolute Difference Between Two Values",
+      "slug": "minimum-absolute-difference-between-two-values",
+      "problemName": "3880-minimum-absolute-difference-between-two-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference-between-two-values/",
+      "folderPath": "Previous-Solutions/3880-minimum-absolute-difference-between-two-values/",
+      "readmePath": "Previous-Solutions/3880-minimum-absolute-difference-between-two-values/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3880-minimum-absolute-difference-between-two-values.java",
+          "path": "Previous-Solutions/3880-minimum-absolute-difference-between-two-values/3880-minimum-absolute-difference-between-two-values.java",
+          "sha": "21c062d2a2fb275d94c7129a1325c161f2d2f8f1",
+          "lastSyncedAt": "2026-12-06T21:16:44.481Z"
         }
       ]
     },
