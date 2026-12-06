@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-06T21:17:16.130Z",
+  "updatedAt": "2026-12-06T21:19:02.592Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "Previous-Solutions/0053-maximum-subarray/",
+      "readmePath": "Previous-Solutions/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "Previous-Solutions/0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "5d626324bc9aeb334e12205457dbe7b833620a03",
+          "lastSyncedAt": "2026-12-06T21:19:02.592Z"
+        }
+      ]
+    },
     {
       "frontendId": "70",
       "title": "Climbing Stairs",
