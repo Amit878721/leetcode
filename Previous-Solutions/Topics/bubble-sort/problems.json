@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bubble-sort",
+    "name": "Bubble Sort",
+    "tagId": "79848"
+  },
+  "updatedAt": "2026-12-06T21:24:13.200Z",
+  "problems": [
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "Previous-Solutions/0075-sort-colors/",
+      "readmePath": "Previous-Solutions/0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0075-sort-colors.cpp",
+          "path": "Previous-Solutions/0075-sort-colors/0075-sort-colors.cpp",
+          "sha": "d584a1dfdac7990d108eb8fa4478ac2acfcecc8b",
+          "lastSyncedAt": "2026-12-06T21:24:13.200Z"
+        }
+      ]
+    }
+  ]
+}
