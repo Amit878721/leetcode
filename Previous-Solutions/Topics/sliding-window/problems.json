@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-06T21:14:05.225Z",
+  "updatedAt": "2026-12-06T21:14:21.882Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "Previous-Solutions/0003-longest-substring-without-repeating-characters/",
+      "readmePath": "Previous-Solutions/0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0003-longest-substring-without-repeating-characters.cpp",
+          "path": "Previous-Solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
+          "sha": "ac02cac59303563525be0cc6719b13292a9c4945",
+          "lastSyncedAt": "2026-12-06T21:14:21.882Z"
+        }
+      ]
+    },
     {
       "frontendId": "1004",
       "title": "Max Consecutive Ones III",
