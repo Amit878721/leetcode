@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:20:11.370Z",
+  "updatedAt": "2026-12-06T21:20:20.369Z",
   "problems": [
     {
       "frontendId": "11",
@@ -124,6 +124,26 @@
           "path": "Previous-Solutions/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "63268c83e9f9dd1ac319c7b353968be03ab3fb0a",
           "lastSyncedAt": "2026-12-06T21:20:11.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "Previous-Solutions/0136-single-number/",
+      "readmePath": "Previous-Solutions/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0136-single-number.java",
+          "path": "Previous-Solutions/0136-single-number/0136-single-number.java",
+          "sha": "a6fe5c1aa17d84af2dad306c441209dfbcbefa59",
+          "lastSyncedAt": "2026-12-06T21:20:20.369Z"
         }
       ]
     },
