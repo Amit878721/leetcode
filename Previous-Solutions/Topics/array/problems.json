@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:19:02.592Z",
+  "updatedAt": "2026-12-06T21:19:22.855Z",
   "problems": [
     {
       "frontendId": "27",
@@ -284,6 +284,26 @@
           "path": "Previous-Solutions/2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.java",
           "sha": "4ffb0bdabf81373992e8c3ceee80039bd52c0eed",
           "lastSyncedAt": "2026-12-06T21:15:47.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3774",
+      "title": "Absolute Difference Between Maximum and Minimum K Elements",
+      "slug": "absolute-difference-between-maximum-and-minimum-k-elements",
+      "problemName": "3774-absolute-difference-between-maximum-and-minimum-k-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/absolute-difference-between-maximum-and-minimum-k-elements/",
+      "folderPath": "Previous-Solutions/3774-absolute-difference-between-maximum-and-minimum-k-elements/",
+      "readmePath": "Previous-Solutions/3774-absolute-difference-between-maximum-and-minimum-k-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3774-absolute-difference-between-maximum-and-minimum-k-elements.java",
+          "path": "Previous-Solutions/3774-absolute-difference-between-maximum-and-minimum-k-elements/3774-absolute-difference-between-maximum-and-minimum-k-elements.java",
+          "sha": "67a1f43fb4482ae849f975b3f16807b2b136e16f",
+          "lastSyncedAt": "2026-12-06T21:19:22.855Z"
         }
       ]
     },
