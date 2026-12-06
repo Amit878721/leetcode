@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T21:14:37.712Z",
+  "updatedAt": "2026-12-06T21:14:50.922Z",
   "problems": [
     {
       "frontendId": "209",
@@ -64,6 +64,26 @@
           "path": "Previous-Solutions/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
           "sha": "9162d6bd15c41f50441c8e5ddabbee6ff3162bb0",
           "lastSyncedAt": "2026-12-06T21:14:05.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4048",
+      "title": "Count Values With Equally Spaced Occurrences I",
+      "slug": "count-values-with-equally-spaced-occurrences-i",
+      "problemName": "4048-count-values-with-equally-spaced-occurrences-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-i/",
+      "folderPath": "Previous-Solutions/4048-count-values-with-equally-spaced-occurrences-i/",
+      "readmePath": "Previous-Solutions/4048-count-values-with-equally-spaced-occurrences-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4048-count-values-with-equally-spaced-occurrences-i.java",
+          "path": "Previous-Solutions/4048-count-values-with-equally-spaced-occurrences-i/4048-count-values-with-equally-spaced-occurrences-i.java",
+          "sha": "4d71557defb7239fecc58c13809c91db7effad90",
+          "lastSyncedAt": "2026-12-06T21:14:50.922Z"
         }
       ]
     }
