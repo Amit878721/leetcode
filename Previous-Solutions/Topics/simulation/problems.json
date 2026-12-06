@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-06T21:17:44.822Z",
+  "updatedAt": "2026-12-06T21:19:13.835Z",
   "problems": [
+    {
+      "frontendId": "3775",
+      "title": "Reverse Words With Same Vowel Count",
+      "slug": "reverse-words-with-same-vowel-count",
+      "problemName": "3775-reverse-words-with-same-vowel-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-with-same-vowel-count/",
+      "folderPath": "Previous-Solutions/3775-reverse-words-with-same-vowel-count/",
+      "readmePath": "Previous-Solutions/3775-reverse-words-with-same-vowel-count/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3775-reverse-words-with-same-vowel-count.java",
+          "path": "Previous-Solutions/3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
+          "sha": "6ca854a0b1f49b20986f6708ed7378ecff2226b9",
+          "lastSyncedAt": "2026-12-06T21:19:13.835Z"
+        }
+      ]
+    },
     {
       "frontendId": "3838",
       "title": "Weighted Word Mapping",
