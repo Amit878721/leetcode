@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T21:19:41.206Z",
+  "updatedAt": "2026-12-06T21:19:49.253Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "Previous-Solutions/0125-valid-palindrome/0125-valid-palindrome.java",
           "sha": "a8395be8661aaa8247a5b82dd62c3fe55b261e35",
           "lastSyncedAt": "2026-12-06T21:16:33.128Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "Previous-Solutions/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "Previous-Solutions/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.java",
+          "path": "Previous-Solutions/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+          "sha": "dbcf3f1bdef92c6a87b8a3e1d5d8121d6ee72288",
+          "lastSyncedAt": "2026-12-06T21:19:49.253Z"
         }
       ]
     },
