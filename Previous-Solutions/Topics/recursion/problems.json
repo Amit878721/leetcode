@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-16T11:02:58.272Z",
+  "updatedAt": "2026-12-16T13:43:13.893Z",
   "problems": [
     {
       "frontendId": "50",
@@ -44,6 +44,14 @@
           "path": "Previous-Solutions/0206-reverse-linked-list/0206-reverse-linked-list.cpp",
           "sha": "becc767833ada62f68e45bda7cf9c4aff2cfb81b",
           "lastSyncedAt": "2026-12-16T11:02:58.272Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0206-reverse-linked-list.java",
+          "path": "Previous-Solutions/0206-reverse-linked-list/0206-reverse-linked-list.java",
+          "sha": "747335f0b6cf1928138ad723736ae470f6d71e66",
+          "lastSyncedAt": "2026-12-16T13:43:13.893Z"
         }
       ]
     },
