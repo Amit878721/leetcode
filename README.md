@@ -1,17 +1,21 @@
-# LeetCode
+# LeetCode Solutions
 
-This repository contains the LeetCode problems I solve using Java and C++.
+This repository contains my implementations of selected LeetCode problems using **Java** and **C++**.
 
-I created this repository to keep track of my solutions, practice DSA regularly, and improve my problem-solving skills.
+The primary focus is on developing problem-solving skills, strengthening knowledge of Data Structures and Algorithms, and exploring efficient approaches to coding problems.
 
-### Languages
+## Programming Languages
+
 - Java
 - C++
 
-### About This Repository
-- Solutions are synced automatically using LeetSync.
-- Each problem has its own folder.
-- I use this repository to keep my solutions organized and revisit them whenever needed.
+## Repository Overview
 
-I will keep updating this repository as I solve more problems.
+- Solutions are maintained in their respective programming languages.
+- Each solution is organized for easy readability and reference.
+- New solutions are added as I progress through LeetCode problems.
+
+## Objective
+
+To build a consistent problem-solving practice, improve algorithmic thinking, and maintain a record of my solutions and learning progress.
 
