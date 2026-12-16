@@ -16,3 +16,4 @@ class Solution {
         return prev;
     }
 }
+ // Note we use Singly ined list and Solve using 3 Pointer Approach.
