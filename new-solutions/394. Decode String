@@ -1,0 +1,38 @@
+class Solution {
+    public String decodeString(String s) {
+        Stack<Character> stack = new Stack<>();
+        for(int i=0;i<s.length();i++){
+            char ch=s.charAt(i);
+            if(ch != ']') {
+            stack.push(ch);
+            }
+             else {
+                StringBuilder sb = new StringBuilder();
+                while(stack.peek() != '[') {
+                    sb.append(stack.pop());
+                }
+                stack.pop();
+                sb.reverse();
+                int count = 0;
+                int place = 1;
+                while(!stack.isEmpty() &&
+                      stack.peek()>='0' &&
+                      stack.peek()<='9') {
+                    count += (stack.pop()-'0') * place;
+                    place *= 10;
+                }
+
+                for(int j=0; j<count; j++) {
+                    for(int k=0; k<sb.length(); k++) {
+                        stack.push(sb.charAt(k));
+                    }
+                }
+            }
+        }
+        StringBuilder ans = new StringBuilder();
+        for(char c : stack) {
+            ans.append(c);
+        }
+        return ans.toString();
+    }
+}
